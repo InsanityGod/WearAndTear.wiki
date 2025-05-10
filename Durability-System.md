@@ -35,6 +35,11 @@ Accepts: [`RepairItemProps`](https://github.com/InsanityGod/WearAndTear/blob/mas
 # Properties
 The main properties of a part are defined in [`PartProps`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Config/Props/PartProps.cs) but custom parts may accept extra properties, which can be found in the [`Config/Props`](https://github.com/InsanityGod/WearAndTear/tree/master/WearAndTear/Config/Props) folder.
 
+# Decay
+Decay is calculated by the [`IDecayEngine`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Interfaces/IDecayEngine.cs) [implementations](https://github.com/InsanityGod/WearAndTear/tree/master/WearAndTear/Code/DecayEngines) that are registered at [`WearAndTearModSystem.DecayEngines`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/WearAndTearModSystem.cs#L28), which use the `Props.AvgLifeSpanInYears` and other factors (such as being sheltered) to calculate how much damage it should have taken.
+
+Each part can specify the types of decay they are affected by in the [`PartProps`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Config/Props/PartProps.cs), if multiple are specified it will become the average of them (to ensure that `Props.AvgLifeSpanInYears` is somewhat accurate)
+
 # Auto Part Registry
 WearAndTear uses something I call AutoPartRegistry, to automatically add the above behaviors to blocks based on conditions (and the template configuration in the config).
 
