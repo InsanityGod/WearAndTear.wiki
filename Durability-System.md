@@ -1,7 +1,7 @@
 WearAndTear uses a set of BlockEntityBehaviors to create a part based durability system for BlockEntities.
 
 # Behaviors
-## PartController
+## [PartController](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/PartController.cs)
 Behavior Code: `wearandtear:PartController`
 
 This is behavior is required to use the durability system as it is what manages all the parts.
