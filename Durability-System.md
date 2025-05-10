@@ -6,34 +6,34 @@ Behavior Code: `wearandtear:PartController`
 
 This is behavior is required to use the durability system as it is what manages all the parts.
 
-## Part
+## [Part](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/Part.cs)
 Behavior Code: `wearandtear:Part`
 
 This is the base class that defines a part, any part with modified logic has to inherit from this.
 
-Accepts: `PartProps`
+Accepts: [`PartProps`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Config/Props/PartProps.cs)
 
-## ProtectivePart & OptionalProtectivePart
+## [ProtectivePart](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/Parts/Protective/ProtectivePart.cs) & [OptionalProtectivePart](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/Parts/Protective/OptionalProtectivePart.cs)
 Behavior Codes: `wearandtear:ProtectivePart` & `wearandtear:OptionalProtectivePart`
 
 These are parts that provide bonuses to other parts.
 
-Accepts: `ProtectivePartProps`
+Accepts: [`ProtectivePartProps`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Config/Props/ProtectivePartProps.cs)
 
-## ItemPart
+## [ItemPart](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/Parts/Abstract/ItemPart.cs)
 Behavior Code: `N/A`
 
-This is the base class for item parts (since pretty much all blocks handle their item differently...), for implementations see `HelveItemPart` & `PulverizerItemPart`.
+This is the base class for item parts (since pretty much all blocks handle their item differently...), for implementations see [`HelveItemPart`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/Parts/Item/HelveItemPart.cs) & [`PulverizerItemPart`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/Parts/Item/PulverizerItemPart.cs).
 
-## RepairItem
+## [RepairItem](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Code/Behaviours/RepairItem.cs)
 Behavior Code: `wearandtear:RepairItem`
 
 This is the behavior that makes it so an item can repair a Part.
 
-Accepts: `RepairItemProps`
+Accepts: [`RepairItemProps`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Config/Props/RepairItemProps.cs)
 
 # Properties
-The main properties of a part are defined in `PartProps` but custom parts may accept extra properties, which can be found in the [`Config/Props`](https://github.com/InsanityGod/WearAndTear/tree/master/WearAndTear/Config/Props) folder.
+The main properties of a part are defined in [`PartProps`](https://github.com/InsanityGod/WearAndTear/blob/master/WearAndTear/Config/Props/PartProps.cs) but custom parts may accept extra properties, which can be found in the [`Config/Props`](https://github.com/InsanityGod/WearAndTear/tree/master/WearAndTear/Config/Props) folder.
 
 # Auto Part Registry
 WearAndTear uses something I call AutoPartRegistry, to automatically add the above behaviors to blocks based on conditions (and the template configuration in the config).
